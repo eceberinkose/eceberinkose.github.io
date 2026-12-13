@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ece Berin Köse | Kişisel CV</title>
+    <style>
+        :root {
+            --primary: #2b4c7e;
+            --secondary: #567ebb;
+            --bg: #f4f7fa;
+            --card: #ffffff;
+            --text: #2d3748;
+            --muted: #64748b;
+            --border: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 850px;
+            margin: 20px auto;
+            background: var(--card);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+            overflow: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #ffffff;
+            padding: 40px 35px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.2rem;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.92;
+        }
+        .links {
+            margin-top: 15px;
+        }
+        .links a {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.18);
+            color: #ffffff;
+            text-decoration: none;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            transition: background 0.2s;
+        }
+        .links a:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+        main {
+            padding: 35px;
+        }
+        section {
+            margin-bottom: 32px;
+        }
+        section:last-child {
+            margin-bottom: 0;
+        }
+        h2 {
+            color: var(--primary);
+            font-size: 1.35rem;
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        .item {
+            margin-bottom: 16px;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            font-weight: 600;
+            color: #1e293b;
+        }
+        .date {
+            color: var(--secondary);
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+        .sub {
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+            gap: 18px;
+        }
+        .skill-box {
+            background: #f8fafc;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 16px;
+        }
+        .skill-box h3 {
+            color: var(--primary);
+            font-size: 1.02rem;
+            margin-bottom: 10px;
+        }
+        .skill-box ul, .cert-list {
+            padding-left: 18px;
+        }
+        .skill-box li, .cert-list li {
+            margin-bottom: 8px;
+            font-size: 0.94rem;
+        }
+        .badge {
+            display: inline-block;
+            background: #e0e7ff;
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.92rem;
+        }
+        footer {
+            text-align: center;
+            padding: 18px;
+            background: #f8fafc;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 0.85rem;
+        }
+        @media (max-width: 600px) {
+            header { padding: 30px 20px; }
+            main { padding: 22px; }
+            header h1 { font-size: 1.75rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ece Berin Köse</h1>
+            <p>Sosyal Hizmet 3. Sınıf Öğrencisi | Sosyal Medya &amp; İçerik Koordinasyonu</p>
+            <div class="links">
+                <a href="https://github.com/eceberinkose" target="_blank">GitHub Profilim</a>
+            </div>
+        </header>
+
+        <main>
+            <section>
+                <h2>Eğitim Bilgileri</h2>
+                <div class="item">
+                    <div class="item-header">
+                        <span>İstanbul Sabahattin Zaim Üniversitesi (İZÜ)</span>
+                        <span class="date">Devam Ediyor (3. Sınıf)</span>
+                    </div>
+                    <div class="sub">Sosyal Hizmet Lisans Programı</div>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>Özel Samsun Boğaziçi Anadolu Lisesi</span>
+                        <span class="date">Mezun</span>
+                    </div>
+                    <div class="sub">Yabancı Dil Bölümü</div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Kulüp &amp; Gönüllülük Deneyimi</h2>
+                <div class="item">
+                    <div class="item-header">
+                        <span>İZÜ Genç İyilik Kulübü</span>
+                        <span class="date">2026 - 2027</span>
+                    </div>
+                    <div class="sub">Sosyal Medya Ekibi Koordinasyonu</div>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>İZÜ Sosyal Hizmet Kulübü</span>
+                        <span class="date">2025 - 2026</span>
+                    </div>
+                    <div class="sub">Sosyal Medya Ekibi Üyesi</div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Teknik ve Dijital Beceriler</h2>
+                <div class="skills-grid">
+                    <div class="skill-box">
+                        <h3>Ofis ve Dokümantasyon Programları</h3>
+                        <ul>
+                            <li><strong>Microsoft Office (Word, PowerPoint):</strong> Raporlama, sunum hazırlama ve temel-orta düzey tablolama işlemlerinde etkin kullanım.</li>
+                            <li><strong>Google Workspace (Dokümanlar, E-Tablolar, Slaytlar, Drive):</strong> Bulut tabanlı ortak çalışma ve dosya yönetimi.</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <h3>Tasarım ve Sosyal Medya Araçları</h3>
+                        <ul>
+                            <li><strong>Canva (İleri Düzey):</strong> Kurumsal afiş, duyuru görseli, sunum ve sosyal medya içerik tasarımı.</li>
+                            <li><strong>Sosyal Medya Yönetimi:</strong> Kurumsal hesap yönetimi, içerik planlama ve dijital iletişim araçları.</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <h3>Veri Analizi ve İstatistik</h3>
+                        <ul>
+                            <li><strong>Jamovi (Temel / Orta Düzey):</strong> Nicel veri girişi, istatistiksel analiz ve araştırma bulgularının raporlanması.</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-box">
+                        <h3>Diğer Teknik Beceriler</h3>
+                        <ul>
+                            <li><strong>Dijital İletişim ve Toplantı Araçları:</strong> Zoom, Google Meet ve Microsoft Teams üzerinden çevrimiçi toplantı ve etkinlik organizasyonu.</li>
+                            <li><strong>Hızlı Klavye ve İnternet Araştırması:</strong> Etkili bilgi tarama, dijital arşivleme ve e-posta yönetimi.</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <h2>Yabancı Dil</h2>
+                <span class="badge">İngilizce — B1 (Orta Düzey)</span>
+            </section>
+
+            <section>
+                <h2>Sertifikalar ve Eğitimler</h2>
+                <ul class="cert-list">
+                    <li><strong>İZÜ (2024):</strong> Proje Tasarlama ve Makale Yazımı Eğitimi</li>
+                    <li><strong>MEB Yaygın Eğitim Sertifikası (2016):</strong> Türkiye Bağımlılıkla Mücadele Eğitimi</li>
+                    <li><strong>MEB Yaygın Eğitim Sertifikası (2014):</strong> Okullar Hayat Olsun Projesi Eğitimi</li>
+                </ul>
+            </section>
+        </main>
+
+        <footer>
+            &copy; 2026 Ece Berin Köse — Bilgisayar Okuryazarlığı Dersi Dijital CV Projesi
+        </footer>
+    </div>
+</body>
+</html>
